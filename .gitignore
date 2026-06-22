@@ -1,0 +1,24 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.gradio/
+.cache/
+*.egg-info/
+dist/
+build/
+
+# Generated stories and logs
+islamic_stories_output/
+
+# Environment and secrets
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
